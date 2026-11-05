@@ -1,2 +1,3 @@
-# nisq-cts-preparation-characterization
-Preparation and characterization of Gibbs state and conditional thermal states on NISQ hardware
+# NISQ Preparation and Characterization of Conditional Thermal States for Precision Thermometry
+
+Code and data for arXiv:2611.XXXXX.
